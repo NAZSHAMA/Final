@@ -1,0 +1,23 @@
+{
+  "id": "ethics-safety/index",
+  "title": "Ethics & Safety",
+  "description": "As robots become more integrated into society, ethical and safety considerations become increasingly important.",
+  "source": "@site/docs/ethics-safety/index.md",
+  "sourceDirName": "ethics-safety",
+  "slug": "/ethics-safety/",
+  "permalink": "/ai-humanoid-robotics-book/docs/ethics-safety/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/ethics-safety/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Simulation",
+    "permalink": "/ai-humanoid-robotics-book/docs/simulation/"
+  }
+}

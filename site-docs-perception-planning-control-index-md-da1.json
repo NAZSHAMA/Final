@@ -1,0 +1,27 @@
+{
+  "id": "perception-planning-control/index",
+  "title": "Perception, Planning & Control",
+  "description": "This section covers the three fundamental components of robotic systems: perception (sensing the environment), planning (deciding what to do), and control (executing actions).",
+  "source": "@site/docs/perception-planning-control/index.md",
+  "sourceDirName": "perception-planning-control",
+  "slug": "/perception-planning-control/",
+  "permalink": "/ai-humanoid-robotics-book/docs/perception-planning-control/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/perception-planning-control/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Embodied Intelligence",
+    "permalink": "/ai-humanoid-robotics-book/docs/embodied-intelligence/"
+  },
+  "next": {
+    "title": "Vision-Language-Action Systems",
+    "permalink": "/ai-humanoid-robotics-book/docs/vla-systems/"
+  }
+}

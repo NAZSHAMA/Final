@@ -1,0 +1,27 @@
+{
+  "id": "simulation/index",
+  "title": "Simulation",
+  "description": "Simulation is a crucial component of robotics development, allowing for testing and validation of robotic systems in virtual environments before deployment in the real world.",
+  "source": "@site/docs/simulation/index.md",
+  "sourceDirName": "simulation",
+  "slug": "/simulation/",
+  "permalink": "/ai-humanoid-robotics-book/docs/simulation/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/simulation/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Vision-Language-Action Systems",
+    "permalink": "/ai-humanoid-robotics-book/docs/vla-systems/"
+  },
+  "next": {
+    "title": "Ethics & Safety",
+    "permalink": "/ai-humanoid-robotics-book/docs/ethics-safety/"
+  }
+}

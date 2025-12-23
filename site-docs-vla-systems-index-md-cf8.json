@@ -1,0 +1,27 @@
+{
+  "id": "vla-systems/index",
+  "title": "Vision-Language-Action Systems",
+  "description": "Vision-Language-Action (VLA) systems represent an advanced approach to robotics that integrates visual perception, language understanding, and motor control in a unified framework.",
+  "source": "@site/docs/vla-systems/index.md",
+  "sourceDirName": "vla-systems",
+  "slug": "/vla-systems/",
+  "permalink": "/ai-humanoid-robotics-book/docs/vla-systems/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/vla-systems/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Perception, Planning & Control",
+    "permalink": "/ai-humanoid-robotics-book/docs/perception-planning-control/"
+  },
+  "next": {
+    "title": "Simulation",
+    "permalink": "/ai-humanoid-robotics-book/docs/simulation/"
+  }
+}

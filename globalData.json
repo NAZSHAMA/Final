@@ -1,0 +1,95 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/ai-humanoid-robotics-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/ai-humanoid-robotics-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "embodied-intelligence/index",
+              "path": "/ai-humanoid-robotics-book/docs/embodied-intelligence/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ethics-safety/index",
+              "path": "/ai-humanoid-robotics-book/docs/ethics-safety/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "fundamentals/robotics-basics",
+              "path": "/ai-humanoid-robotics-book/docs/fundamentals/robotics-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/ai-humanoid-robotics-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "perception-planning-control/index",
+              "path": "/ai-humanoid-robotics-book/docs/perception-planning-control/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "simulation/index",
+              "path": "/ai-humanoid-robotics-book/docs/simulation/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/ai-humanoid-robotics-book/docs/tutorial-extras/translate-your-site"
+            },
+            {
+              "id": "vla-systems/index",
+              "path": "/ai-humanoid-robotics-book/docs/vla-systems/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/ai-humanoid-robotics-book/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

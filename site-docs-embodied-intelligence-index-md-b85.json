@@ -1,0 +1,27 @@
+{
+  "id": "embodied-intelligence/index",
+  "title": "Embodied Intelligence",
+  "description": "Embodied intelligence refers to the idea that intelligence emerges through the interaction between an agent and its environment. In robotics, this means that a robot's physical form and its interactions with the world contribute to its ability to learn and perform intelligent behaviors.",
+  "source": "@site/docs/embodied-intelligence/index.md",
+  "sourceDirName": "embodied-intelligence",
+  "slug": "/embodied-intelligence/",
+  "permalink": "/ai-humanoid-robotics-book/docs/embodied-intelligence/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/embodied-intelligence/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Robotics Basics",
+    "permalink": "/ai-humanoid-robotics-book/docs/fundamentals/robotics-basics"
+  },
+  "next": {
+    "title": "Perception, Planning & Control",
+    "permalink": "/ai-humanoid-robotics-book/docs/perception-planning-control/"
+  }
+}

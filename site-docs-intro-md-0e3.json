@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Introduction to AI-Humanoid Robotics",
+  "description": "Welcome to the fascinating world of AI-Humanoid Robotics. This book explores how artificial intelligence and robotics converge to create machines that can interact with the world in human-like ways.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/ai-humanoid-robotics-book/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Robotics Basics",
+    "permalink": "/ai-humanoid-robotics-book/docs/fundamentals/robotics-basics"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fundamentals/robotics-basics",
+  "title": "Robotics Basics",
+  "description": "Welcome to the fundamentals of robotics. This section covers the essential concepts you need to understand about robots and how they work.",
+  "source": "@site/docs/fundamentals/robotics-basics.md",
+  "sourceDirName": "fundamentals",
+  "slug": "/fundamentals/robotics-basics",
+  "permalink": "/ai-humanoid-robotics-book/docs/fundamentals/robotics-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/ai-humanoid-robotics-book/edit/main/docs/fundamentals/robotics-basics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to AI-Humanoid Robotics",
+    "permalink": "/ai-humanoid-robotics-book/docs/intro"
+  },
+  "next": {
+    "title": "Embodied Intelligence",
+    "permalink": "/ai-humanoid-robotics-book/docs/embodied-intelligence/"
+  }
+}

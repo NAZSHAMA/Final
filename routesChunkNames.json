@@ -1,0 +1,332 @@
+{
+  "/ai-humanoid-robotics-book/__docusaurus/debug-a0b": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/config-f0a": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/content-46a": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    },
+    "__props": "__props---ai-humanoid-robotics-book-docusaurus-debug-content-277-755"
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/globalData-13c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/metadata-276": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/registry-0c6": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/__docusaurus/debug/routes-29e": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docusaurus-debugb-38-dd7"
+    }
+  },
+  "/ai-humanoid-robotics-book/blog-28c": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blogf-4-f-826"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-871-04f"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-925-ed7"
+      }
+    ],
+    "__props": "__props---ai-humanoid-robotics-book-blog-02-e-d27"
+  },
+  "/ai-humanoid-robotics-book/blog/archive-931": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "__props": "__props---ai-humanoid-robotics-book-blog-archive-929-47d"
+  },
+  "/ai-humanoid-robotics-book/blog/authors-a0f": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-list-page-621-70c",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "__props": "__props---ai-humanoid-robotics-book-blog-authorsc-66-6fb"
+  },
+  "/ai-humanoid-robotics-book/blog/authors/all-sebastien-lorber-articles-8c4": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blogf-4-f-826"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-925-ed7"
+      }
+    ],
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "__props": "__props---ai-humanoid-robotics-book-blog-authors-all-sebastien-lorber-articles-30-c-00c"
+  },
+  "/ai-humanoid-robotics-book/blog/authors/yangshun-498": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-871-04f"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-925-ed7"
+      }
+    ],
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "__props": "__props---ai-humanoid-robotics-book-blog-authors-yangshunb-8-d-c79"
+  },
+  "/ai-humanoid-robotics-book/blog/first-blog-post-116": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "content": "content---ai-humanoid-robotics-book-blog-first-blog-poste-27-2b7"
+  },
+  "/ai-humanoid-robotics-book/blog/long-blog-post-fe1": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "content": "content---ai-humanoid-robotics-book-blog-long-blog-post-736-3f5"
+  },
+  "/ai-humanoid-robotics-book/blog/mdx-blog-post-5e8": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "content": "content---ai-humanoid-robotics-book-blog-mdx-blog-post-593-6a2"
+  },
+  "/ai-humanoid-robotics-book/blog/tags-eb3": {
+    "__comp": "__comp---theme-blog-tags-list-page-01-a-d0b",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "__props": "__props---ai-humanoid-robotics-book-blog-tags-154-f01"
+  },
+  "/ai-humanoid-robotics-book/blog/tags/docusaurus-36d": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blogf-4-f-826"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-871-04f"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-925-ed7"
+      }
+    ],
+    "__props": "__props---ai-humanoid-robotics-book-blog-tags-docusaurus-60-f-af1"
+  },
+  "/ai-humanoid-robotics-book/blog/tags/facebook-398": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      }
+    ],
+    "__props": "__props---ai-humanoid-robotics-book-blog-tags-facebook-28-d-582"
+  },
+  "/ai-humanoid-robotics-book/blog/tags/hello-736": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-766-436"
+      },
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-871-04f"
+      }
+    ],
+    "__props": "__props---ai-humanoid-robotics-book-blog-tags-hello-088-63b"
+  },
+  "/ai-humanoid-robotics-book/blog/tags/hola-f97": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "items": [
+      {
+        "content": "content---ai-humanoid-robotics-book-blog-925-ed7"
+      }
+    ],
+    "__props": "__props---ai-humanoid-robotics-book-blog-tags-holaaa-0-cc6"
+  },
+  "/ai-humanoid-robotics-book/blog/welcome-7e7": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---ai-humanoid-robotics-book-blog-authorsace-222"
+      },
+      "plugin": "plugin---ai-humanoid-robotics-book-blog-369-69e"
+    },
+    "sidebar": "sidebar---ai-humanoid-robotics-book-blog-814-569",
+    "content": "content---ai-humanoid-robotics-book-blog-welcomed-9-f-c33"
+  },
+  "/ai-humanoid-robotics-book/markdown-page-420": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-markdown-pagea-74-d13"
+    },
+    "content": "content---ai-humanoid-robotics-book-markdown-page-393-df5"
+  },
+  "/ai-humanoid-robotics-book/docs-6de": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-docsaba-0ca"
+    }
+  },
+  "/ai-humanoid-robotics-book/docs-849": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---ai-humanoid-robotics-book-docs-287-add"
+  },
+  "/ai-humanoid-robotics-book/docs-aba": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/ai-humanoid-robotics-book/docs/embodied-intelligence/-1ef": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-embodied-intelligence-b-85-27a"
+  },
+  "/ai-humanoid-robotics-book/docs/ethics-safety/-9be": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-ethics-safety-fee-1fa"
+  },
+  "/ai-humanoid-robotics-book/docs/fundamentals/robotics-basics-4e4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-fundamentals-robotics-basics-983-3fd"
+  },
+  "/ai-humanoid-robotics-book/docs/intro-3be": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-intro-0-e-3-dd5"
+  },
+  "/ai-humanoid-robotics-book/docs/perception-planning-control/-812": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-perception-planning-control-da-1-453"
+  },
+  "/ai-humanoid-robotics-book/docs/simulation/-2ca": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-simulation-798-422"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/congratulations-f7f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-congratulations-822-a2e"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-blog-post-cc0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-create-a-blog-post-533-825"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-document-e83": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-create-a-document-1-e-4-a33"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/create-a-page-cce": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-create-a-page-5-c-8-c27"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/deploy-your-site-760": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-deploy-your-sitef-55-ec6"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-basics/markdown-features-f50": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-basics-markdown-features-18-c-8d7"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-extras/manage-docs-versions-a01": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-extras-manage-docs-versionsdff-328"
+  },
+  "/ai-humanoid-robotics-book/docs/tutorial-extras/translate-your-site-163": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-tutorial-extras-translate-your-sitee-44-b73"
+  },
+  "/ai-humanoid-robotics-book/docs/vla-systems/-0e3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---ai-humanoid-robotics-book-docs-vla-systems-cf-8-f9c"
+  },
+  "/ai-humanoid-robotics-book/-262": {
+    "__comp": "__comp---site-src-pages-index-tsx-1-df-d3e",
+    "__context": {
+      "plugin": "plugin---ai-humanoid-robotics-book-markdown-pagea-74-d13"
+    },
+    "config": "config---ai-humanoid-robotics-book-5-e-9-353"
+  }
+}
